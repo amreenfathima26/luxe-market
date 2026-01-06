@@ -1,0 +1,84 @@
+:root {
+    /* Color Palette - Premium & Vibrant */
+    --primary: #00B894; /* Vivid Green */
+    --primary-dark: #00A383;
+    --secondary: #6C5CE7; /* Soft Purple for accents */
+    --accent: #FD79A8; /* Pink for highlighting ads/offers */
+    
+    --bg-body: #F4F7F6;
+    --bg-glass: rgba(255, 255, 255, 0.7);
+    --bg-card: #FFFFFF;
+    
+    --text-main: #2D3436;
+    --text-muted: #636E72;
+    --text-light: #DFE6E9;
+
+    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 20px 25px rgba(0, 0, 0, 0.15);
+    
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-full: 9999px;
+
+    --font-main: 'Outfit', sans-serif;
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Mode Support (Future proofing, can be toggled via class) */
+body.dark-mode {
+    --bg-body: #1E1E2E;
+    --bg-glass: rgba(30, 30, 46, 0.7);
+    --bg-card: #27293D;
+    --text-main: #FFFFFF;
+    --text-muted: #A0A0A0;
+    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--text-muted);
+    border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
